@@ -1,0 +1,37 @@
+<!doctype html>
+<html>
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Overthinker</title>
+    <link rel="stylesheet" href="popup.css">
+</head>
+
+<body>
+    <div id="ghci-popup">
+        <div id="header">
+            <div id="brand">Overthinker</div>
+        </div>
+        <div id="ghci-status">
+            <strong>Status:</strong> <span id="ghci-status-text">Checking...</span>
+        </div>
+        <div id="ghci-actions">
+            <button id="ghci-btn-x" class="primary" disabled>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                    stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M22 2L11 13"></path>
+                    <path d="M22 2L15 22L11 13L2 9L22 2Z"></path>
+                </svg>
+                Minify
+            </button>
+
+        </div>
+        <div id="ghci-footer">
+            <small id="ghci-note">Model status is reported from the active tab.</small>
+        </div>
+    </div>
+    <script src="popup.js"></script>
+</body>
+
+</html>

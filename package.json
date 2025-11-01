@@ -1,0 +1,16 @@
+{
+    "name": "button-injector",
+    "version": "1.0.0",
+    "private": true,
+    "description": "Button injector extension - build tooling",
+    "scripts": {
+        "build": "esbuild src/index.js --bundle --outfile=dist/content_script.js --platform=browser --target=es2017 --minify",
+        "build:watch": "esbuild src/index.js --bundle --outfile=dist/content_script.js --platform=browser --target=es2017 --watch"
+    },
+    "devDependencies": {
+        "esbuild": "^0.19.0"
+    },
+    "dependencies": {
+        "gsap": "^3.12.5"
+    }
+}
