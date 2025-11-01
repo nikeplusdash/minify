@@ -60,19 +60,3 @@ npm run build:watch
 2. Enable "Developer mode" (toggle in top-right).
 3. Click "Load unpacked" and select: `/Users/nikeshkumar/Documents/hackathon`.
 4. On supported platforms (ChatGPT, Gemini), a Minify button is injected near the chat input. No global buttons are injected at the top of `<body>`.
-
-## Testing
-
-- Open DevTools Console.
-- Click "Minify" to open the inline minify overlay and generate a concise prompt.
-
-## Adding New Features
-
-To add a new button:
-1. Create a handler in `src/core/handlers.js` as a static method.
-2. Add site-specific injection logic in `src/injector.js` to render a `UIButton` near the target input on supported pages (avoid global insertion).
-3. Update `src/ui/styles.js` with any new CSS if needed.
-
-To modify global styling, edit `DESIGN_TOKENS` and `CSS_RULES` in `src/ui/styles.js`.
-
-To add LLM functionality, extend `src/llm/LocalLanguageModel.js` with helper methods and call them from handlers.
